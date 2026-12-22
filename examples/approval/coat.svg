@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 248">
+  <defs>
+    <pattern id="weave" width="4" height="4" patternUnits="userSpaceOnUse">
+      <path d="M-1 1L1-1M0 4L4 0M3 5L5 3" stroke="#d3dbeb" opacity=".11" stroke-width=".8"/>
+    </pattern>
+    <linearGradient id="twill" x2="1" y2=".35">
+      <stop stop-color="#1b3045"/><stop offset=".37" stop-color="#395978"/>
+      <stop offset=".64" stop-color="#304d6f"/><stop offset="1" stop-color="#192f4a"/>
+    </linearGradient>
+    <path id="shape" d="M128 29L80 49 64 69 36 195 72 204 95 126 92 222Q147 230 228 222L225 126 248 204 284 195 256 69 240 49 192 29Z"/>
+    <path id="pocket" d="M0 0H44V47L38 53H6L0 47Z" fill="#284664" stroke="#172c46"/>
+    <g id="button"><circle r="4" fill="#b79063"/><circle r="2.7" fill="#6c5034"/><circle r="1.5" fill="#d4ab7c"/></g>
+  </defs>
+  <rect width="320" height="248" fill="#e9e7df"/>
+  <use href="#shape" transform="translate(2 5)" fill="#22364c" opacity=".12"/>
+  <use href="#shape" fill="url(#twill)"/>
+  <g stroke="#192e48" fill="none" stroke-width="2">
+    <path d="M80 49Q98 90 95 126M240 49Q222 90 225 126M155 60V225M170 58V225M38 182L76 192M282 182L244 192"/>
+  </g>
+  <use href="#pocket" x="102" y="146"/>
+  <use href="#pocket" x="178" y="146"/>
+  <use href="#pocket" transform="translate(179 76) scale(.84 .86)"/>
+  <use href="#shape" fill="url(#weave)"/>
+  <g fill="none" stroke="#bea17c" stroke-dasharray="2 2" stroke-width=".9">
+    <path d="M96 215Q155 221 224 215M104 152H144M180 152H220M181 81H214M158 60V222M167 60V222M43 187L73 195M277 187L247 195"/>
+  </g>
+  <path d="M128 29L135 21H185L192 29L161 68Z" fill="#17283c"/>
+  <path d="M146 29H174V38H146Z" fill="#ddd7c3"/>
+  <path d="M135 21L160 61L141 52L119 68L128 29ZM185 21L161 61L179 52L201 68L192 29Z" fill="#395572" stroke="#182f47" stroke-width="1.5"/>
+  <use href="#button" x="162" y="69"/><use href="#button" x="162" y="101"/>
+  <use href="#button" x="162" y="133"/><use href="#button" x="162" y="165"/><use href="#button" x="162" y="197"/>
+</svg>

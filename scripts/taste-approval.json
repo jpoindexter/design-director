@@ -1,0 +1,13 @@
+[
+  ["see", ".conflict", "€148"],
+  ["see", "#save:disabled"],
+  ["tap", "#resolve"],
+  ["see", "#save:focus"],
+  ["tap", "#save"],
+  ["see", "#outcome", "Draft saved locally"],
+  ["tap", "summary"],
+  ["see", "#records dd:first-of-type", "Machine wash cold · €128"],
+  ["see", "#records dd:last-of-type", "Hand wash cold · €128"],
+  ["tap", "#undo"],
+  ["see", "#records dd:last-of-type", "No draft saved"]
+]

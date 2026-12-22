@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tide Press · Edition desk</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#172e2a;--quiet:#50645e;--rule:#c7cdc3;--accent:#a4371a;--paper:#f8f7f1}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.48 -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif}
+header,nav,footer,.line,.tools,.actions,.meta{display:flex;align-items:center;gap:18px}
+header,footer,.line,.meta{justify-content:space-between}
+header{border-bottom:1px solid var(--rule);padding:0 6%;min-height:74px}
+.brand{font:bold 26px Georgia;letter-spacing:-1.1px;display:flex;align-items:center;gap:10px}
+nav{gap:26px;align-self:stretch}
+a,button,input,select{font:inherit;color:inherit}
+a{text-decoration:none;display:inline-flex;align-items:center;min-height:44px;border-bottom:3px solid transparent;padding-top:3px;font-weight:550;font-size:15px}
+a[aria-current]{border-color:var(--accent);color:var(--accent)}
+a:hover,button:hover{text-decoration:underline;text-underline-offset:4px}
+button,input,select{min-height:44px;border-radius:4px;padding:8px 14px;border:1px solid #77867e;background:transparent}
+button,select{cursor:pointer}
+button{font-weight:550}
+button:active{transform:translateY(1px)}
+:focus-visible{outline:3px solid #0067bc;outline-offset:3px}
+main,footer{width:min(88%,1210px);margin:auto}
+main{min-height:64vh;padding:48px 0}
+h1:focus{outline:none}
+h1,h2,p,figure{margin:0}
+h1,h2{font:normal clamp(40px,4vw,62px)/1.08 Georgia,serif;letter-spacing:-.04em}
+h2{font-size:30px}
+.eyebrow,dt,.meta,footer{color:var(--quiet);font:13px/1.45 ui-monospace,Menlo,monospace}
+.eyebrow{letter-spacing:.08em;text-transform:uppercase;font-weight:bold;margin-bottom:12px}
+.sub{margin:12px 0 0;color:var(--quiet)}
+.grid,.proof{display:grid;grid-template-columns:repeat(3,1fr);gap:38px 26px;margin-top:32px}
+.print{padding:0;text-align:left;border:0;border-radius:0;display:block}
+.art{width:100%;display:block;aspect-ratio:1.55}
+.print strong{display:block;font:25px Georgia;margin:15px 0 6px}
+.print:hover strong{text-decoration:underline}
+.meta{gap:6px;flex-wrap:wrap}
+.flag{color:var(--accent);font-weight:bold}
+.tools,.line,.actions{flex-wrap:wrap}
+.actions{gap:10px;margin-top:22px}
+.primary{background:var(--ink);border-color:var(--ink);color:white}
+footer{padding:16px 0;border-top:1px solid var(--rule);gap:10px;flex-wrap:wrap}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;margin-top:24px}
+th,td{text-align:left;padding:13px 10px;border-bottom:1px solid var(--rule)}
+th{font-size:14px;color:var(--quiet);border-top:1px solid var(--rule)}
+th:first-child,td:first-child{padding-left:0}
+td:first-child button,th button,.link{background:none;border:0;padding:0;text-align:left;text-decoration:underline;text-underline-offset:4px}
+td:first-child button{display:flex;align-items:center;gap:16px;text-decoration:none}
+td:first-child .art{width:92px}
+.num{text-align:right}
+.proof{grid-template-columns:1.4fr 1fr;gap:5%;margin:0}
+figcaption{margin-top:14px}
+.review{padding:10px 0}
+.note{font-size:15px;margin-top:20px;max-width:48ch;color:var(--quiet)}
+dl{margin:24px 0 14px}
+dl>div{display:grid;grid-template-columns:32% auto;align-items:baseline;border-top:1px solid var(--rule);padding:12px 0}
+dd{margin:0}
+summary{cursor:pointer;font-weight:550;padding:11px 0}
+details{border-block:1px solid var(--rule)}
+details p{padding:0 0 12px}
+#status{color:var(--accent);margin-top:12px}
+.review{padding-top:0}
+.actions button{white-space:nowrap}
+@media(min-width:931px) and (max-width:1060px){.proof{grid-template-columns:1.15fr 1fr;gap:4%}}
+@media(max-width:425px){.actions button{flex-grow:1}}
+.early .review{border:1px solid var(--rule);padding:22px}
+.early dl>div{border:1px solid var(--rule);padding:8px;margin-bottom:7px}
+.early .actions button{background:var(--ink);color:white}
+.early .flag{color:var(--quiet)}
+@media(max-width:930px){.grid{grid-template-columns:repeat(2,1fr)}.proof{grid-template-columns:1fr;gap:20px}.line{align-items:flex-start;flex-direction:column}.tools{gap:10px}main{padding:32px 0}}
+@media(max-width:650px){header{flex-wrap:wrap;padding-top:16px;gap:6px}nav{width:100%;gap:24px}.grid{grid-template-columns:1fr;gap:30px}.tools>*{max-width:100%}td:first-child .art,.minor{display:none}th,td{font-size:14px;padding:12px 5px}h1{font-size:38px}.review{padding:0}.meta,footer{font-size:12px}.actions{gap:12px}.actions .primary{flex:1}.line{gap:16px}main{padding:24px 0}.grid{margin-top:22px}}
+</style>
+<header><div class="brand"><svg aria-hidden="true" width="36" height="32" viewBox="0 0 36 32"><circle cx="18" cy="10" r="9" fill="#c74a22"/><path d="M1 17q8-5 17 0t17 0M1 23q8-5 17 0t17 0M1 29q8-5 17 0t17 0" fill="none" stroke="#172e2a" stroke-width="3"/></svg>Tide Press</div><nav aria-label="Edition views"><a href="#collection">Collection</a><a href="#editions">Editions</a><a href="#proof">Proof desk</a></nav></header>
+<main id="main"></main>
+<footer><span>Tide Press / Sample workspace</span><span>Local demo · Resets on reload</span></footer>
+<script>
+const data=[
+ ['Cape Alder',36,4,'#e9b360','#d74b2c','#789990','#1e5152','#173431',475,135],
+ ['Salt Marsh',8,2,'#a8c9bf','#ffeca2','#94a767','#35716b','#153f41',190,123],
+ ['North Sound',24,6,'#e8c1aa','#b43620','#968393','#514e6b','#252f45',350,175],
+ ['Low Water',12,3,'#9cc4d7','#fcdfad','#387998','#155b77','#122f42',455,159],
+ ['Gold Point',40,8,'#e4ad55','#f9ebbf','#c96838','#a3411c','#4f3027',215,107],
+ ['Winter Inlet',16,5,'#c3c4cf','#ffecb4','#778295','#394f6c','#1d3148',275,153]
+].map(([title,count,v,...palette],i)=>({title,count,v,palette,i,status:i===1||i===3?'Approved':'In review'}))
+const early=location.search.includes('early')
+document.body.classList.toggle('early',early)
+function art({i,palette,light}){
+ const [sky,sun,far,sea,base,x,y]=palette
+ const ink=light?far:base
+ let seed=i+1
+ const rand=()=>((seed=seed*16807%2147483647)/2147483647)
+ const hill=(top,phase,fill)=>'<path fill="'+fill+'" d="M0 400 '+Array.from({length:81},(_,k)=>'L'+k*8+' '+(top+Math.sin(k/14+phase)*44+Math.sin(k/5+phase)*10+rand()*5)).join(' ')+'V400Z"/>'
+ const reflection=i%2?620-x:x
+ const shimmer=Array.from({length:140},(_,k)=>{
+ let yy=230+rand()*160,xx=rand()*630
+ return '<path stroke="'+(Math.abs(xx-reflection)<45+rand()*40?sun:far)+'" opacity=".8" stroke-width="'+(rand()*2+1)+'" d="M'+xx+' '+yy+'h'+rand()*50+'"/>'
+ }).join('')
+ const pine=(a,b,h)=>'<path fill="'+ink+'" transform="translate('+a+' '+b+') scale('+h+')" d="M0 2v-89l-8 26h4l-10 18h6l-12 21h7l-11 17h48L13-22h7L8-43h6L4-61h4L0-87Z"/>'
+ const trees=Array.from({length:15},(_,j)=>pine(j*11,300+Math.pow(j,1.8)*.55,rand()*1.25+.3)).join('')
+ return '<svg class="art" role="img" aria-label="'+data[i].title+' coastal print, '+(light?'light':'dark')+' shoreline" viewBox="0 0 620 400"><defs><filter id="grain'+i+'"><feTurbulence baseFrequency=".7" numOctaves="3" stitchTiles="stitch"/></filter></defs><rect width="620" height="400" fill="'+sky+'"/><circle cx="'+x+'" cy="'+y+'" r="65" fill="'+sun+'"/><g transform="translate('+(i%2?620:0)+' 0) scale('+(i%2?-1:1)+' 1)">'+hill(168,i+3,far)+hill(210,i+5,sea)+'<rect y="225" width="620" height="175" fill="'+sea+'"/>'+shimmer+hill(358,i+4,ink)+trees+'<path d="M0 268Q80 286 138 320L341 400H0Z" fill="'+ink+'"/></g><rect width="620" height="400" filter="url(#grain'+i+')" opacity=".24" style="mix-blend-mode:multiply"/></svg>'
+}
+let current=data[0], filter='All prints', query='', order=0
+const root=document.querySelector('main')
+const html=s=>{root.innerHTML=s}
+function openProof(i){current=data[i];location.hash='proof'}
+function render(){
+ const view=location.hash.slice(1)||'collection'
+ document.querySelectorAll('nav a').forEach(a=>a.hash==='#'+view?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'))
+ if(view==='proof')return proof()
+ const ledger=view==='editions'
+ html('<div class="line"><div><p class="eyebrow">Coastal series &nbsp; / &nbsp; Vol. 02</p><h1 tabindex="-1">'+(ledger?'Edition register':'The coast in ink')+'</h1><p class="sub" id="total" role="status"></p></div><div class="tools">'+(ledger?'<input type="search" aria-label="Search titles" placeholder="Search titles">':'')+'<select aria-label="Review status"><option>All prints</option><option>In review</option><option>Approved</option></select></div></div><div id="results"></div>')
+ const select=root.querySelector('select');select.value=filter;select.onchange=()=>{filter=select.value;results()}
+ const search=root.querySelector('input');if(search){search.value=query;search.oninput=()=>{query=search.value;results()}}
+ function results(){
+ const rows=data.filter(d=>(filter==='All prints'||filter===d.status)&&(!ledger||d.title.toLowerCase().includes(query.trim().toLowerCase())))
+ if(ledger&&order)rows.sort((a,b)=>order*(a.count-b.count))
+ document.querySelector('#total').textContent=rows.length+' of 6 prints · '+rows.filter(d=>d.status==='In review').length+' awaiting review'
+ const flag=d=>'<span class="'+(d.status==='In review'?'flag':'')+'">'+d.status+'</span>'
+ const out=document.querySelector('#results')
+ if(!rows.length){out.innerHTML='<p class="note">No prints match. <button class="link">Clear search and filters</button></p>';out.querySelector('button').onclick=()=>{query='';filter='All prints';render();root.querySelector('input,select').focus()};return}
+ out.innerHTML=ledger?'<table aria-label="Print editions"><thead><tr><th>Title</th><th class="minor">Proof</th><th>Review</th><th class="num" aria-sort="'+(order===1?'ascending':order?'descending':'none')+'"><button id="sort">Copies '+(order===1?'↑':order?'↓':'↕')+'</button></th></tr></thead><tbody>'+rows.map(d=>'<tr><td><button data-id="'+d.i+'">'+art(d)+d.title+'</button></td><td class="minor">v'+d.v+'</td><td>'+flag(d)+'</td><td class="num">'+d.count+'</td></tr>').join('')+'</tbody></table>':'<div class="grid">'+rows.map(d=>'<button class="print" data-id="'+d.i+'">'+art(d)+'<strong>'+d.title+'</strong><span class="meta"><span>'+d.count+' copies · v'+d.v+'</span>'+flag(d)+'</span></button>').join('')+'</div>'
+ out.querySelectorAll('[data-id]').forEach(b=>b.onclick=()=>openProof(+b.dataset.id))
+ if(ledger)out.querySelector('#sort').onclick=()=>{order=order===1?-1:1;results();root.querySelector('#sort').focus()}
+ }
+ results()
+}
+function proof(){
+ const d=current, approved=d.status==='Approved'
+ const change=d.light?'Lighten the shoreline ink for a softer contrast with the water.':'Deepen the shoreline ink for better separation from the water.'
+ const alternate=d.light?'Try darker ink':'Try lighter ink'
+ html('<div class="proof"><figure>'+art(d)+'<figcaption class="meta"><span>Plate 0'+(d.i+1)+' / 06</span><span>Linocut · 42 × 27 cm</span></figcaption></figure><section class="review"><p class="eyebrow">Proof '+d.v+' &nbsp; / &nbsp; <span class="flag">'+d.status+'</span></p><h1 tabindex="-1">'+d.title+'</h1><p class="sub">Coastal series · '+d.count+' copies</p><dl><div><dt>Proposed by</dt><dd>'+(d.edited?'Local edit':'Print assistant')+'</dd></div><div><dt>Change</dt><dd>'+change+'</dd></div></dl><details><summary>Inspect the source</summary><p>Studio note 12 · “Keep the water light. The treeline needs to read as a single dark shape.”</p></details><p class="note">Approval records this proof locally. Nothing goes to the printer.</p><div class="actions">'+(approved?'<button id="undo">Undo approval</button>':'<button class="primary" id="approve">Approve proof '+d.v+'</button><button id="revise">'+(early?'Request changes':alternate)+'</button>')+'</div><p id="status" role="status"></p></section></div>')
+ const act=(id,status,version,message)=>{let b=root.querySelector('#'+id);if(b)b.onclick=()=>{if(version){d.light=!d.light;d.edited=true}d.status=status;d.v+=version;proof();root.querySelector('.actions button').focus();root.querySelector('#status').textContent=message}}
+ act('approve','Approved',0,'Recorded locally for proof '+d.v+'.')
+ act('undo','In review',0,'Approval removed.')
+ act('revise','In review',1,'Ink changed. Review the new proof before approval.')
+}
+window.onhashchange=()=>{render();root.querySelector('h1').focus();window.scrollTo(0,0)}
+render()
+</script>
+</html>

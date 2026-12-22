@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Selvedge · Review a catalogue edit</title>
+  <link rel="stylesheet" href="review.css">
+  <script defer src="review.js"></script>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <svg viewBox="0 0 42 32" width="36" height="28" aria-hidden="true">
+        <path fill="currentColor" d="M0 26 13 3h7L7 26zm11 0L24 3h7L18 26zm11 0L35 3h7L29 26z"/>
+      </svg>Selvedge
+    </div>
+    <span>Catalogue <span class="divider">/</span> Draft review</span>
+    <button id="restart">Reset demo</button>
+  </header>
+  <main>
+    <section class="intro">
+      <div>
+        <p class="label">Autumn collection &nbsp; / &nbsp; Item 047</p>
+        <h1 tabindex="-1">Review catalogue changes</h1>
+      </div>
+      <span class="revision">Draft 03</span>
+    </section>
+    <div class="workspace">
+      <aside>
+        <img src="coat.svg" alt="Indigo chore jacket with a pointed collar and three patch pockets">
+        <div>
+          <h2>Chore jacket</h2>
+          <p>Indigo twill · CJ-047</p>
+        </div>
+        <div class="brief">
+          <h3>Owner’s brief</h3>
+          <p>Update the care instructions to hand wash. Keep the price at €128. Save a draft only.</p>
+        </div>
+      </aside>
+      <section class="panel" aria-label="Review">
+        <div id="proposal"></div>
+        <div id="outcome" role="status" aria-live="polite"></div>
+        <div id="actions"></div>
+      </section>
+    </div>
+    <details>
+      <summary>Inspect the local records</summary>
+      <p>These are sample records in this browser tab. Reloading resets the demo.</p>
+      <dl id="records"></dl>
+    </details>
+  </main>
+  <footer>
+    <span>Explore layouts</span>
+    <nav aria-label="Layout examples">
+      <a href="?view=log">Activity</a>
+      <a href="?view=compare">Comparison</a>
+      <a href="?view=edit">Preview</a>
+    </nav>
+  </footer>
+</body>
+</html>
